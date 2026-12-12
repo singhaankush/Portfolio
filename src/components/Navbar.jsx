@@ -135,7 +135,7 @@ export default function Navbar() {
             href="#contact"
             className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-[var(--accent-bordeaux)] px-4 py-2 font-mono text-[10.5px] font-medium tracking-[0.16em] uppercase text-[#FAF5EC] transition-all duration-300 hover:opacity-90 dark:bg-[var(--accent-gold)] dark:text-[#0B0807]"
           >
-            <span>Commission</span>
+            <span>Connect</span>
             <ArrowUpRight size={12} />
           </a>
 
